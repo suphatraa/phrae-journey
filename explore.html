@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>สถานที่ทั้งหมด | PHRAE JOURNEY</title>
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="explore-page">
+
+<header class="navbar">
+  <a href="index.html" class="logo">
+    PHRAE<span> JOURNEY.</span>
+  </a>
+
+  <nav>
+    <a href="index.html">หน้าแรก</a>
+    <a class="active" href="explore.html">สถานที่ทั้งหมด</a>
+    <a href="trip.html">แผนเที่ยว 1 วัน</a>
+  </nav>
+
+  <a href="trip.html" class="nav-button">วางแผนเที่ยว</a>
+</header>
+
+<!-- ส่วนแบนเนอร์พร้อมภาพพื้นหลัง -->
+<section class="page-banner">
+  <p class="eyebrow">EXPLORE PHRAE</p>
+  <h1>สถานที่ทั้งหมด</h1>
+  <p>รวมที่เที่ยว ที่กิน และที่พักในจังหวัดแพร่</p>
+</section>
+
+<!-- ส่วนค้นหาและแสดงสถานที่ -->
+<section class="section">
+
+  <div class="search-box">
+    <input
+      type="text"
+      id="searchInput"
+      placeholder="ค้นหาสถานที่ที่คุณสนใจ..."
+    >
+  </div>
+
+  <div class="filter-buttons">
+    <button class="filter-btn active" data-type="ทั้งหมด">ทั้งหมด</button>
+    <button class="filter-btn" data-type="เที่ยว">ที่เที่ยว</button>
+    <button class="filter-btn" data-type="กิน">ที่กิน</button>
+    <button class="filter-btn" data-type="พัก">ที่พัก</button>
+  </div>
+
+  <div class="card-grid" id="placeList"></div>
+
+  <p
+    id="noResults"
+    class="muted"
+    style="display:none;text-align:center;margin-top:30px"
+  >
+    ไม่พบสถานที่ที่ค้นหา
+  </p>
+
+</section>
+
+<footer>
+  <h2>PHRAE JOURNEY.</h2>
+  <p>เที่ยวแพร่ให้มีความหมายในทุกการเดินทาง</p>
+  <p>© 2026 PHRAE JOURNEY</p>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,1762 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Kanit', sans-serif;
+  background: #F5F1E8;
+  color: #344E41;
+  line-height: 1.7;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.navbar {
+  min-height: 75px;
+  padding: 12px 7%;
+  background: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 12px #0000000a;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+  color: #344E41;
+  white-space: nowrap;
+}
+
+.logo span {
+  color: #A3B18A;
+}
+
+.navbar nav {
+  display: flex;
+  gap: 28px;
+}
+
+.navbar nav a {
+  font-size: 15px;
+  color: #666;
+  transition: .3s;
+}
+
+.navbar nav a:hover,
+.navbar nav a.active {
+  color: #52734D;
+  font-weight: 600;
+}
+
+.nav-button,
+.main-button {
+  background: #344E41;
+  color: white;
+  padding: 10px 23px;
+  border-radius: 30px;
+  transition: .3s;
+  display: inline-block;
+}
+
+.nav-button:hover,
+.main-button:hover {
+  background: #A3B18A;
+  transform: translateY(-2px);
+}
+
+.hero {
+  min-height: 570px;
+  background:
+    linear-gradient(90deg, #17291edb, #17291e35),
+    url('https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1800')
+    center/cover;
+  display: flex;
+  align-items: center;
+  padding: 70px 10%;
+  color: white;
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.eyebrow {
+  font-size: 12px;
+  letter-spacing: 3px;
+  color: #A3B18A;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.hero h1 {
+  font-size: clamp(34px, 5vw, 55px);
+  line-height: 1.4;
+  margin-bottom: 18px;
+}
+
+.hero-content > p:not(.eyebrow) {
+  color: #eee;
+  margin-bottom: 30px;
+}
+
+.section {
+  padding: 75px 8%;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  gap: 20px;
+}
+
+.section-heading h2,
+.category-section h2 {
+  font-size: 30px;
+}
+
+.muted {
+  color: #888;
+  font-size: 14px;
+}
+
+.text-link {
+  color: #52734D;
+  font-weight: 600;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.place-card {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px #00000008;
+  transition: .3s;
+}
+
+.place-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px #00000012;
+}
+
+.place-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+.card-info {
+  padding: 22px;
+}
+
+.tag {
+  display: inline-block;
+  padding: 4px 13px;
+  border-radius: 30px;
+  background: #E7EDDF;
+  color: #52734D;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.card-info h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.card-info p {
+  color: #888;
+  font-size: 14px;
+  min-height: 48px;
+  margin-bottom: 12px;
+}
+
+.card-info a,
+.timeline-card a {
+  color: #52734D;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.category-section {
+  text-align: center;
+  padding: 65px 8%;
+  background: #E9EDE3;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 35px;
+}
+
+.category-box {
+  background: white;
+  padding: 30px 15px;
+  border-radius: 15px;
+  font-size: 35px;
+  transition: .3s;
+}
+
+.category-box:hover {
+  transform: translateY(-5px);
+}
+
+.category-box h3 {
+  font-size: 21px;
+  margin: 8px 0;
+}
+
+.category-box p {
+  font-size: 14px;
+  color: #888;
+}
+
+footer {
+  background: #344E41;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+footer h2 {
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+footer p {
+  color: #D9E0D2;
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+.page-banner {
+  background: linear-gradient(120deg, #344E41, #728B69);
+  color: white;
+  text-align: center;
+  padding: 85px 20px;
+}
+
+.page-banner h1 {
+  font-size: 40px;
+  margin-bottom: 8px;
+}
+
+.page-banner p:last-child {
+  color: #E5EADD;
+}
+
+.search-box {
+  max-width: 550px;
+  margin: 0 auto 25px;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 15px 22px;
+  border: 1px solid #ddd;
+  border-radius: 35px;
+  outline: none;
+  font-family: inherit;
+  font-size: 15px;
+}
+
+.search-box input:focus {
+  border-color: #52734D;
+  box-shadow: 0 0 0 3px #A3B18A33;
+}
+
+.filter-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 35px;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  font-family: inherit;
+  padding: 9px 25px;
+  border: 1px solid #A3B18A;
+  border-radius: 30px;
+  background: white;
+  color: #52734D;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background: #344E41;
+  color: white;
+  border-color: #344E41;
+}
+
+.detail-content {
+  margin-top: 25px;
+}
+
+.detail-content > img {
+  width: 100%;
+  max-height: 450px;
+  object-fit: cover;
+  border-radius: 18px;
+}
+
+.detail-content h1 {
+  font-size: 35px;
+  margin: 20px 0 10px;
+}
+
+.detail-description {
+  color: #666;
+  max-width: 850px;
+  margin: 15px 0;
+}
+
+.detail-info {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  margin-top: 25px;
+}
+
+.detail-info p {
+  margin: 8px 0;
+}
+
+.trip-banner {
+  background:
+    linear-gradient(#263b2dc9, #263b2d99),
+    url('https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1500')
+    center/cover;
+}
+
+.timeline {
+  max-width: 850px;
+  margin: 30px auto;
+  border-left: 3px solid #A3B18A;
+  padding-left: 28px;
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 35px;
+}
+
+.timeline-item::before {
+  content: "";
+  width: 15px;
+  height: 15px;
+  background: #52734D;
+  border: 4px solid #F5F1E8;
+  border-radius: 50%;
+  position: absolute;
+  left: -39px;
+  top: 5px;
+}
+
+.time {
+  font-weight: 600;
+  color: #52734D;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.timeline-card {
+  display: flex;
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px #00000008;
+}
+
+.timeline-card img {
+  width: 220px;
+  min-height: 180px;
+  object-fit: cover;
+}
+
+.timeline-card div {
+  padding: 20px;
+}
+
+.timeline-card h3 {
+  margin-bottom: 8px;
+}
+
+.timeline-card p {
+  font-size: 14px;
+  color: #888;
+  margin-bottom: 10px;
+}
+
+.detail-section {
+  min-height: 500px;
+}
+
+@media (max-width: 850px) {
+  .navbar {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .navbar nav {
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    padding: 15px;
+  }
+
+  .navbar nav {
+    width: 100%;
+    gap: 12px;
+  }
+
+  .navbar nav a {
+    font-size: 13px;
+  }
+
+  .nav-button {
+    display: none;
+  }
+
+  .hero {
+    min-height: 480px;
+    padding: 40px 7%;
+  }
+
+  .section {
+    padding: 45px 6%;
+  }
+
+  .section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .card-grid,
+  .category-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .page-banner h1 {
+    font-size: 30px;
+  }
+
+  .timeline {
+    padding-left: 20px;
+  }
+
+  .timeline-item::before {
+    left: -31px;
+  }
+
+  .timeline-card {
+    flex-direction: column;
+  }
+
+  .timeline-card img {
+    width: 100%;
+    height: 190px;
+  }
+
+  .detail-content h1 {
+    font-size: 27px;
+  }
+}
+
+/* ==================================
+   PHRAE JOURNEY - HOME PAGE DESIGN
+================================== */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+/* NAVBAR */
+
+.navbar {
+    padding: 13px 7%;
+    min-height: 82px;
+    background: #fff;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #A3B18A;
+}
+
+.logo small {
+    display: block;
+    font-family: 'Kanit', sans-serif;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #999;
+    font-weight: 400;
+}
+
+.nav-button {
+    font-size: 13px;
+}
+
+/* HERO */
+
+.hero-new {
+    height: 650px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 0 10%;
+    color: white;
+
+    background:
+    linear-gradient(
+        90deg,
+        rgba(35, 58, 43, .75),
+        rgba(35, 58, 43, .25)
+    ),
+    url('https://commons.wikimedia.org/wiki/Special:FilePath/Wat_Phra_That_Cho_Hae.jpg')
+    center 45% / cover no-repeat;
+}
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+
+    background:
+    linear-gradient(
+        90deg,
+        rgba(25, 43, 32, .88),
+        rgba(25, 43, 32, .48),
+        rgba(25, 43, 32, .08)
+    );
+}
+
+.hero-content-new {
+    position: relative;
+    z-index: 2;
+    max-width: 700px;
+    animation: appear 1s ease;
+}
+
+.hero-label {
+    display: inline-block;
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #D9C59B;
+    margin-bottom: 25px;
+}
+
+.hero-content-new h1 {
+    font-size: clamp(38px, 5vw, 62px);
+    line-height: 1.45;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.hero-content-new h1 span {
+    color: #D9C59B;
+}
+
+.hero-content-new p {
+    font-size: 16px;
+    line-height: 2;
+    color: #E5E5E5;
+    margin-bottom: 32px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn-primary {
+    display: inline-block;
+    background: #344E41;
+    color: white;
+    padding: 13px 27px;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: .3s;
+}
+
+.btn-primary:hover {
+    background: #6F896B;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    display: inline-block;
+    padding: 12px 27px;
+    border: 1px solid #ffffffa8;
+    color: white;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: .3s;
+}
+
+.btn-outline:hover {
+    background: white;
+    color: #344E41;
+}
+
+.hero-bottom {
+    position: absolute;
+    bottom: 25px;
+    left: 10%;
+    right: 10%;
+    display: flex;
+    justify-content: space-between;
+    color: #ffffffb8;
+    font-size: 10px;
+    letter-spacing: 2px;
+    z-index: 2;
+}
+
+/* INTRO */
+
+.intro-section {
+    padding: 90px 12%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: center;
+    background: #F5F1E8;
+}
+
+.sub-title {
+    color: #8B9C75;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+.intro-left h2 {
+    font-size: 34px;
+    line-height: 1.6;
+    margin-top: 15px;
+    color: #344E41;
+}
+
+.intro-right {
+    border-left: 2px solid #A3B18A;
+    padding-left: 30px;
+}
+
+.intro-right p {
+    color: #777;
+    font-size: 15px;
+    line-height: 2.2;
+}
+
+/* CATEGORY */
+
+.category-section-new {
+    padding: 85px 8%;
+    background: white;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title h2 {
+    font-size: 32px;
+    margin: 12px 0;
+    color: #344E41;
+}
+
+.section-title p {
+    color: #999;
+    font-size: 14px;
+}
+
+.category-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.category-card {
+    height: 390px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    color: white;
+    display: block;
+}
+
+.category-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .6s;
+}
+
+.category-card:hover img {
+    transform: scale(1.08);
+}
+
+.category-overlay {
+    position: absolute;
+    inset: 0;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+
+    background: linear-gradient(
+        transparent,
+        rgba(15, 32, 22, .9)
+    );
+}
+
+.category-overlay span {
+    color: #D9C59B;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.category-overlay h3 {
+    font-size: 23px;
+    margin: 8px 0;
+}
+
+.category-overlay p {
+    font-size: 13px;
+    color: #ddd;
+}
+
+.category-overlay b {
+    font-size: 13px;
+    margin-top: 15px;
+    font-weight: 400;
+}
+
+/* POPULAR PLACES */
+
+.popular-section {
+    padding: 90px 8%;
+    background: #F5F1E8;
+}
+
+.popular-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.popular-card {
+    background: white;
+    overflow: hidden;
+    border-radius: 8px;
+    transition: .3s;
+}
+
+.popular-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 30px #00000012;
+}
+
+.popular-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    display: block;
+}
+
+.popular-info {
+    padding: 24px;
+}
+
+.popular-info span {
+    font-size: 12px;
+    color: #8B9C75;
+}
+
+.popular-info h3 {
+    font-size: 21px;
+    margin: 8px 0;
+}
+
+.popular-info p {
+    font-size: 13px;
+    color: #999;
+    margin-bottom: 17px;
+}
+
+.popular-info a {
+    font-size: 13px;
+    font-weight: 600;
+    color: #52734D;
+}
+
+.view-all {
+    text-align: center;
+    margin-top: 45px;
+}
+
+/* TRIP PROMO */
+
+.trip-promo {
+    min-height: 430px;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    color: white;
+
+    background:
+    linear-gradient(
+        90deg,
+        rgba(30, 50, 37, .92),
+        rgba(30, 50, 37, .35)
+    ),
+    url('https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1800')
+    center/cover;
+}
+
+.trip-promo-content {
+    max-width: 600px;
+}
+
+.trip-promo-content > span {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #D9C59B;
+}
+
+.trip-promo h2 {
+    font-size: 35px;
+    line-height: 1.5;
+    margin: 15px 0;
+}
+
+.trip-promo p {
+    color: #ddd;
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 25px;
+}
+
+.btn-light {
+    display: inline-block;
+    background: #F5F1E8;
+    color: #344E41;
+    padding: 13px 25px;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: .3s;
+}
+
+.btn-light:hover {
+    background: #D9C59B;
+}
+
+/* FOOTER */
+
+.footer-new {
+    background: #263A2F;
+    color: white;
+    padding: 55px 8% 20px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding-bottom: 35px;
+}
+
+.footer-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+}
+
+.footer-content h2 span {
+    color: #A3B18A;
+}
+
+.footer-content p {
+    color: #B9C2B8;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+.footer-menu {
+    display: flex;
+    gap: 25px;
+}
+
+.footer-menu a {
+    font-size: 13px;
+    color: #ddd;
+}
+
+.footer-menu a:hover {
+    color: #D9C59B;
+}
+
+.footer-bottom {
+    border-top: 1px solid #ffffff25;
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.footer-bottom p {
+    font-size: 10px;
+    color: #AAB5A9;
+    letter-spacing: 1px;
+}
+
+/* ANIMATION */
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 850px) {
+
+    .hero-new {
+        height: 570px;
+        padding: 0 7%;
+    }
+
+    .intro-section {
+        padding: 65px 8%;
+        gap: 35px;
+    }
+
+    .category-cards,
+    .popular-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .category-card:last-child {
+        grid-column: span 2;
+    }
+
+}
+
+@media(max-width: 600px) {
+
+    .hero-new {
+        height: 540px;
+        padding: 0 7%;
+        background-position: center;
+    }
+
+    .hero-content-new h1 {
+        font-size: 37px;
+    }
+
+    .hero-content-new p {
+        font-size: 13px;
+    }
+
+    .hero-bottom {
+        font-size: 8px;
+    }
+
+    .intro-section {
+        grid-template-columns: 1fr;
+        padding: 55px 7%;
+        gap: 25px;
+    }
+
+    .intro-left h2 {
+        font-size: 27px;
+    }
+
+    .category-cards,
+    .popular-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .category-card,
+    .category-card:last-child {
+        grid-column: auto;
+        height: 340px;
+    }
+
+    .section-title h2 {
+        font-size: 25px;
+    }
+
+    .trip-promo {
+        padding: 60px 7%;
+    }
+
+    .trip-promo h2 {
+        font-size: 27px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .footer-menu {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+    }
+
+}
+
+/* PHRAE JOURNEY - Pink & Green Theme */
+
+:root {
+    --pink: #DDA6B2;
+    --pink-light: #F8E5E9;
+    --pink-dark: #B97888;
+    --green: #55745B;
+    --green-light: #A8B99A;
+    --cream: #FFF9F5;
+    --text: #35483A;
+}
+
+/* สีพื้นหลังเว็บไซต์ */
+body {
+    background: var(--cream);
+    color: var(--text);
+}
+
+/* Navbar */
+.navbar {
+    background: var(--cream);
+}
+
+/* Logo */
+.logo span,
+.footer-new h2 span {
+    color: var(--pink-dark);
+}
+
+/* เมนู */
+.navbar nav a.active,
+.navbar nav a:hover {
+    color: var(--pink-dark);
+}
+
+/* ปุ่มหลัก */
+.btn-primary,
+.nav-button {
+    background: var(--green);
+    color: white;
+}
+
+.btn-primary:hover,
+.nav-button:hover {
+    background: var(--pink-dark);
+}
+
+/* ปุ่มเส้นขอบ */
+.btn-outline {
+    border-color: var(--pink);
+    color: var(--green);
+}
+
+/* ส่วนแนะนำ */
+.intro-section,
+.popular-section {
+    background: var(--cream);
+}
+
+/* หัวข้อ */
+.sub-title,
+.section-title .sub-title {
+    color: var(--pink-dark);
+}
+
+/* การ์ด */
+.popular-card,
+.category-card {
+    border-radius: 16px;
+}
+
+/* ข้อความในการ์ด */
+.popular-info h3 {
+    color: var(--green);
+}
+
+.popular-info a {
+    color: var(--pink-dark);
+}
+
+/* แถบแผนเที่ยว */
+.trip-promo {
+    background-color: var(--green);
+}
+
+/* Footer */
+.footer-new {
+    background: #35483A;
+    color: white;
+}
+
+.footer-new a:hover {
+    color: var(--pink);
+}
+
+
+/* ======================================
+   PHRAE JOURNEY - REAL PHRAE THEME
+   Pink + Green + Local Attractions
+====================================== */
+
+/* สีหลัก */
+:root {
+    --pink: #DDA6B2;
+    --pink-light: #F8E5E9;
+    --pink-dark: #B97888;
+    --green: #55745B;
+    --green-light: #A8B99A;
+    --cream: #FFF9F5;
+    --text: #35483A;
+}
+
+/* พื้นหลังเว็บไซต์ */
+body {
+    background: var(--cream);
+    color: var(--text);
+}
+
+/* เมนูด้านบน */
+.navbar {
+    background: var(--cream);
+}
+
+.navbar nav a.active,
+.navbar nav a:hover {
+    color: var(--pink-dark);
+}
+
+/* โลโก้ */
+.logo span,
+.footer-new h2 span {
+    color: var(--pink-dark);
+}
+
+/* ปุ่ม */
+.nav-button,
+.btn-primary {
+    background: var(--green);
+}
+
+.nav-button:hover,
+.btn-primary:hover {
+    background: var(--pink-dark);
+}
+
+/* ======================================
+   ภาพหน้าแรก : วัดพระธาตุช่อแฮ จังหวัดแพร่
+====================================== */
+
+.hero-new {
+    background:
+        linear-gradient(
+            90deg,
+            rgba(35, 58, 43, .78),
+            rgba(35, 58, 43, .30),
+            rgba(35, 58, 43, .08)
+        ),
+        url('https://commons.wikimedia.org/wiki/Special:FilePath/Wat_Phra_That_Cho_Hae.jpg')
+        center 45% / cover no-repeat;
+}
+
+/* ป้ายข้อความหน้าแรก */
+.hero-label {
+    color: #F5C9D3;
+}
+
+/* สีข้อความเน้น */
+.hero-content-new h1 span {
+    color: #F5C9D3;
+}
+
+/* ======================================
+   ส่วนแนะนำสถานที่ : สีสดใส
+====================================== */
+
+.intro-section {
+    background: #FFF9F5;
+}
+
+.category-section-new {
+    background: #F8E5E9;
+}
+
+.popular-section {
+    background: #FFF9F5;
+}
+
+.section-title h2 {
+    color: var(--green);
+}
+
+.sub-title {
+    color: var(--pink-dark);
+}
+
+/* การ์ดสถานที่ */
+.popular-card {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px #0000000a;
+}
+
+.popular-card:hover {
+    transform: translateY(-6px);
+}
+
+.popular-info a {
+    color: var(--pink-dark);
+}
+
+/* ======================================
+   แผนเที่ยว 1 วัน : แพะเมืองผี จังหวัดแพร่
+====================================== */
+
+.trip-promo {
+    background:
+        linear-gradient(
+            90deg,
+            rgba(35, 58, 43, .82),
+            rgba(35, 58, 43, .30)
+        ),
+        url('https://commons.wikimedia.org/wiki/Special:FilePath/Phae_Mueang_Phi_Forest_Park1.jpg')
+        center / cover no-repeat;
+}
+
+/* Footer */
+.footer-new {
+    background: #35483A;
+}
+
+.footer-content h2 span {
+    color: var(--pink);
+}
+
+.footer-menu a:hover {
+    color: var(--pink);
+}
+
+/* แบนเนอร์หน้าภายใน */
+.page-banner {
+    background: linear-gradient(
+        120deg,
+        #55745B,
+        #91A98B
+    );
+}
+
+/* ป้ายหมวดหมู่ */
+.tag {
+    background: var(--pink-light);
+    color: var(--pink-dark);
+}
+
+/* ปุ่มค้นหาและตัวกรอง */
+.filter-btn {
+    border-color: var(--green-light);
+    color: var(--green);
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: var(--green);
+    border-color: var(--green);
+}
+
+/* Timeline */
+.timeline {
+    border-left-color: var(--pink);
+}
+
+.timeline-item::before {
+    background: var(--green);
+}
+
+/* Footer และส่วนท้าย */
+.footer-new {
+    color: white;
+}
+
+/* ภาพสำหรับมือถือ */
+@media (max-width: 600px) {
+    .hero-new {
+        background-position: center;
+    }
+
+    .trip-promo {
+        background-position: center;
+    }
+}
+
+
+/* TRIP PAGE - PHRAE JOURNEY */
+
+.trip-banner {
+    background:
+        linear-gradient(
+            120deg,
+            rgba(52, 78, 65, .82),
+            rgba(85, 116, 91, .40)
+        ),
+        url('https://commons.wikimedia.org/wiki/Special:FilePath/Phae_Mueang_Phi_Forest_Park1.jpg')
+        center / cover no-repeat;
+}
+
+.trip-banner .eyebrow {
+    color: #F5C9D3;
+}
+
+.trip-banner h1 {
+    color: white;
+}
+
+.trip-banner p:last-child {
+    color: #FFF9F5;
+}
+
+.timeline-card {
+    border-radius: 16px;
+}
+
+.timeline-card img {
+    object-fit: cover;
+}
+
+.timeline-card h3 {
+    color: #55745B;
+}
+
+.timeline-card a {
+    color: #B97888;
+}
+
+
+/* ======================================
+   DETAIL PAGE - PHRAE JOURNEY
+   Pink + Green Theme
+====================================== */
+
+.detail-section {
+    background: #FFF9F5;
+    min-height: 600px;
+    padding: 65px 10%;
+}
+
+.detail-section .text-link {
+    display: inline-block;
+    color: #B97888;
+    font-size: 15px;
+    margin-bottom: 15px;
+    transition: .3s;
+}
+
+.detail-section .text-link:hover {
+    color: #55745B;
+    transform: translateX(-4px);
+}
+
+.detail-content {
+    max-width: 1000px;
+    margin: 15px auto 0;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px #0000000c;
+}
+
+.detail-content > img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    border-radius: 16px;
+    display: block;
+    margin-bottom: 25px;
+    background: #F8E5E9;
+}
+
+.detail-content .tag {
+    background: #F8E5E9;
+    color: #B97888;
+    padding: 7px 18px;
+    border-radius: 30px;
+    font-size: 13px;
+}
+
+.detail-content h1 {
+    color: #55745B;
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.detail-description {
+    color: #777;
+    font-size: 16px;
+    line-height: 2;
+    margin-bottom: 25px;
+}
+
+.detail-info {
+    background: #FFF9F5;
+    border-left: 5px solid #DDA6B2;
+    border-radius: 12px;
+    padding: 25px 30px;
+    margin-top: 25px;
+}
+
+.detail-info h3 {
+    color: #55745B;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.detail-info p {
+    color: #666;
+    font-size: 15px;
+    margin: 12px 0;
+    line-height: 1.8;
+}
+
+.detail-info strong {
+    color: #55745B;
+}
+
+.detail-content .main-button {
+    background: #55745B;
+    border-radius: 30px;
+    padding: 12px 25px;
+}
+
+.detail-content .main-button:hover {
+    background: #B97888;
+}
+
+/* หน้ารายละเอียดบนมือถือ */
+@media (max-width: 600px) {
+
+    .detail-section {
+        padding: 40px 6%;
+    }
+
+    .detail-content {
+        padding: 18px;
+    }
+
+    .detail-content > img {
+        height: 250px;
+    }
+
+    .detail-content h1 {
+        font-size: 27px;
+    }
+
+    .detail-description {
+        font-size: 14px;
+    }
+
+    .detail-info {
+        padding: 18px;
+    }
+}
+
+/* =================================
+   PHRAE JOURNEY - PINK THEME
+================================= */
+
+:root {
+  --pink: #DDA6B2;
+  --pink-light: #FCECEF;
+  --pink-dark: #C77D91;
+  --green: #8B9B82;
+  --green-light: #E6EDE1;
+  --cream: #FFF9F7;
+  --text: #59434A;
+}
+
+/* พื้นหลังเว็บไซต์ */
+body {
+  background: #FFF9F7;
+  color: #59434A;
+}
+
+/* เมนูด้านบน */
+.navbar {
+  background: #FFF9F7;
+}
+
+/* โลโก้ */
+.navbar .logo,
+.navbar .logo a {
+  color: #C77D91;
+}
+
+/* ลิงก์เมนู */
+.navbar a {
+  color: #76545E;
+}
+
+.navbar a:hover,
+.navbar a.active {
+  color: #C77D91;
+}
+
+/* ปุ่มหลัก */
+.main-button,
+.hero-btn,
+button {
+  background: #DDA6B2;
+  color: white;
+  border: none;
+}
+
+.main-button:hover,
+.hero-btn:hover,
+button:hover {
+  background: #C77D91;
+}
+
+/* ส่วนหัวเว็บไซต์ */
+/* ธีมสีชมพู PHRAE JOURNEY */
+:root {
+  --pink: #DDA6B2;
+  --pink-light: #FCECEF;
+  --pink-dark: #C77D91;
+  --green: #8B9B82;
+  --green-light: #E6EDE1;
+  --cream: #FFF9F7;
+  --text: #59434A;
+}
+
+/* สีพื้นหลังหลัก */
+body {
+  background-color: var(--cream);
+  color: var(--text);
+}
+
+/* แถบเมนู */
+.navbar {
+  background-color: var(--cream);
+}
+
+.navbar .logo {
+  color: var(--pink-dark);
+}
+
+.navbar nav a:hover,
+.navbar nav a.active {
+  color: var(--pink-dark);
+}
+
+/* ปุ่ม */
+.nav-button,
+.btn-primary,
+.main-button {
+  background-color: var(--pink);
+  color: white;
+}
+
+.nav-button:hover,
+.btn-primary:hover,
+.main-button:hover {
+  background-color: var(--pink-dark);
+}
+
+/* หัวข้อและป้าย */
+.sub-title,
+.section-title h2 {
+  color: var(--pink-dark);
+}
+
+.tag {
+  background-color: var(--pink-light);
+  color: var(--pink-dark);
+}
+
+/* การ์ด */
+.place-card,
+.popular-card {
+  background-color: white;
+  border: 1px solid #F2DCE2;
+}
+
+/* ปุ่มกรอง */
+.filter-btn {
+  background-color: var(--pink-light);
+  color: var(--pink-dark);
+}
+
+.filter-btn.active {
+  background-color: var(--pink);
+  color: white;
+}
+
+/* ส่วนแนะนำ */
+.intro-section {
+  background-color: #FFF9F7;
+}
+
+.category-section-new {
+  background-color: #FCECEF;
+}
+
+/* ส่วนท้าย */
+.footer-new {
+  background-color: #F4DDE3;
+  color: var(--text);
+}
+
+/* หัวข้อ */
+h1,
+h2,
+h3 {
+  color: #8F5367;
+}
+
+/* การ์ดสถานที่ */
+.place-card {
+  background: #FFFFFF;
+  border: 1px solid #F2DCE2;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+/* ป้ายหมวดหมู่ */
+.tag {
+  background: #FCECEF;
+  color: #B97888;
+}
+
+/* ปุ่มกรอง */
+.filter-btn {
+  background: #FCECEF;
+  color: #8F5367;
+  border: 1px solid #EBCBD4;
+}
+
+.filter-btn.active {
+  background: #DDA6B2;
+  color: #FFFFFF;
+}
+
+/* ช่องค้นหา */
+input,
+textarea {
+  border: 1px solid #EBCBD4;
+  background: #FFFFFF;
+}
+
+/* ส่วนท้ายเว็บไซต์ */
+footer {
+  background: #F4DDE3;
+  color: #76545E;
+}
+
+/* รายละเอียดสถานที่ */
+.detail-content {
+  background: #FFFFFF;
+  border-radius: 18px;
+}
+
+.detail-info {
+  background: #FCECEF;
+  border-radius: 12px;
+}
+
+
+/* =================================
+   EXPLORE PAGE - PINK BACKGROUND
+================================= */
+
+body:has(#placeList) {
+  background-color: #FFF5F7;
+}
+
+/* พื้นหลังส่วนสถานที่ทั้งหมด */
+body:has(#placeList) .explore-hero {
+  background:
+    linear-gradient(
+      rgba(255, 239, 243, 0.82),
+      rgba(255, 249, 247, 0.88)
+    ),
+    url("../images/explore-bg.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* การ์ดสถานที่ */
+body:has(#placeList) .place-card {
+  background: #FFFFFF;
+  border: 1px solid #F2DCE2;
+}
+
+/* พื้นที่ค้นหาและกรอง */
+body:has(#placeList) .filter-btn {
+  background-color: #FCECEF;
+  color: #B97888;
+}
+
+body:has(#placeList) .filter-btn.active {
+  background-color: #DDA6B2;
+  color: #FFFFFF;
+}
